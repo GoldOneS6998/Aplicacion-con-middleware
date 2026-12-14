@@ -1,11 +1,12 @@
-// index.js
 const express = require("express");
 const app = express();
-const rutas = require("./pruebas/rutas"); // Importar las rutas
+const rutas = require("./rutas");
 
-app.use('/', rutas); // Usar las rutas definidas en el archivo rutas.js
+app.use("/", rutas);
 
-const port = process.env.PORT || 3000;
-app.listen(port, () => {
-    console.log("Servidor en http://localhost:" + port);
-});
+if (require.main === module) {
+    const port = process.env.PORT || 3000;
+    app.listen(port, () => console.log("Servidor en http://localhost:" + port));
+}
+
+module.exports = app;
