@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Middleware</title>
+  <desc id="desc">Flujo de una petición HTTP. Node.js   /   Express   /   node:test</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#f8c67a" opacity=".24"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#172d33"/><stop offset="1" stop-color="#172d33" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="#172d33"/>
+  <rect width="510" x="670" y="12" height="296" fill="url(#dots)"/>
+  <rect width="230" x="669" height="320" fill="url(#fade)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <path stroke="#f8c67a" stroke-width="7" stroke-linecap="round" d="M64 60h47"/>
+    <text x="62" y="150" font-size="76" font-weight="700" fill="#fff" letter-spacing="-3">Middleware</text>
+    <text x="65" y="201" font-size="30" fill="#ebf1f7">Flujo de una petición HTTP</text>
+    <text x="66" y="263" font-size="21" font-weight="600" fill="#f8c67a" xml:space="preserve">Node.js   /   Express   /   node:test</text>
+  </g>
+  <g transform="translate(948 160)" fill="none" stroke="#f8c67a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-168 0h336m-18-19 18 19-18 19"/><rect transform="translate(-100 0) rotate(45)" x="-30" y="-30" width="60" height="60" rx="9" fill="#172d33"/><rect transform="translate(0 0) rotate(45)" x="-30" y="-30" width="60" height="60" rx="9" fill="#f8c67a"/><rect transform="translate(100 0) rotate(45)" x="-30" y="-30" width="60" height="60" rx="9" fill="#172d33"/><path stroke-dasharray="4 10" d="M0-45V-83H110M0 45V83h-110"/>
+  </g>
+</svg>

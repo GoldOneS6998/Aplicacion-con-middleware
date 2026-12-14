@@ -1,10 +1,18 @@
+![Middleware · Flujo de una petición HTTP](./docs/portada.svg)
+
 # Middleware por ruta en Express
 
 Una API mínima para observar el orden de ejecución de dos funciones de middleware. Abre una ruta y compara la respuesta del navegador con la salida de la terminal.
 
+```mermaid
+flowchart LR
+    A["GET /ruta1 o /ruta2"] --> B["FechaHora"] -->|next| C["saludo"] -->|next| D["Respuesta 200"]
+    E["GET /ruta3"] --> D
+```
+
 ## Ejecución local
 
-Con Node.js 22 o posterior y npm, desde la raíz del proyecto ejecuta
+Con Node.js 22 o posterior y npm, ejecuta estos comandos desde la raíz del proyecto.
 
 ```sh
 npm ci
